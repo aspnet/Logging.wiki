@@ -12,12 +12,19 @@
 
 ## Log Levels
 
+##### Debug <br>
+
+The most detailed log messages, may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment. 
+
+_example_: inserting row in Users table: { "User":"LukeW", "Password":"P@ssword" }
+
 ##### Verbose <br>
 
 Logs that are used for interactive investigation during development should use the Verbose level. These logs should primarily contain information useful for debugging and have no long-term value. <br>
 
-_example_: method x was called with parameter y
+This is the default most verbose level of logging.
 
+_example_: method x was called with parameter y
 
 ##### Information <br>
 
