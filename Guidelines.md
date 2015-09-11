@@ -14,9 +14,11 @@
 
 ##### Debug <br>
 
-The most detailed log messages, may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment. 
+The most detailed log messages, may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment.
 
-_example_: inserting row in Users table: { "User":"LukeW", "Password":"P@ssword" }
+It is not recommended that you log sensitive information like passwords to any log level in your application, but frameworks such as Entity Framework will use this level when they are logging things like SQL Statements which could contain sensitive data depending on the queries.
+
+_example_: inserting row in Users table: { "FirstName":"Luke", "LastName":"Waters" }
 
 ##### Verbose <br>
 
