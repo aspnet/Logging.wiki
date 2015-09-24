@@ -56,3 +56,13 @@ _example_: failure to execute or process a task
 A critical log should describe an unrecoverable application or system crash, or a catastrophic failure that requires immediate attention. <br>
 
 _examples_: data loss, stack overflow
+
+## Event Ids
+
+A logging event may specify an integer _event id_. Event ids should uniquely identify a logging publication call site within a logging _category_ (i.e. the name passed to ILoggerFactory.CreateLogger when creating the logger instance). 
+
+
+
+
+
+
