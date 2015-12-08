@@ -12,7 +12,7 @@
 
 ## Log Levels
 
-##### Debug <br>
+##### Trace <br>
 
 The most detailed log messages, may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment.
 
@@ -20,7 +20,7 @@ It is not recommended that you log sensitive information like passwords to any l
 
 _example_: inserting row in Users table: { "FirstName":"Luke", "LastName":"Waters" }
 
-##### Verbose <br>
+##### Debug <br>
 
 Logs that are used for interactive investigation during development should use the Verbose level. These logs should primarily contain information useful for debugging and have no long-term value. <br>
 
