@@ -22,7 +22,7 @@ _example_: inserting row in Users table: { "FirstName":"Luke", "LastName":"Water
 
 ##### Debug <br>
 
-Logs that are used for interactive investigation during development should use the Verbose level. These logs should primarily contain information useful for debugging and have no long-term value. <br>
+Logs that are used for interactive investigation during development should use the Debug level. These logs should primarily contain information useful for debugging and have no long-term value. <br>
 
 This is the default most verbose level of logging.
 
