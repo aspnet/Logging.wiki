@@ -12,7 +12,7 @@
 
 ## Log Levels
 
-##### Trace
+### Trace
 
 The most detailed log messages, may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment.
 
@@ -20,7 +20,7 @@ It is not recommended that you log sensitive information like passwords to any l
 
 _example_: inserting row in Users table: { "FirstName":"Luke", "LastName":"Waters" }
 
-##### Debug
+### Debug
 
 Logs that are used for interactive investigation during development should use the Debug level. These logs should primarily contain information useful for debugging and have no long-term value.
 
@@ -28,7 +28,7 @@ This is the default most verbose level of logging.
 
 _example_: method x was called with parameter y
 
-##### Information
+### Information
 
 Track the general flow of the application using logs at the Information level. These logs should have value in the long term.
 
@@ -39,19 +39,19 @@ Common situations to log:
 
 _examples_: user JohnDoe created an account, an entry was added to the User database
 
-##### Warning
+### Warning
 
 Warnings should highlight an abnormal or unexpected event in the application flow. This event does not cause the application execution to stop, but can signify sub-optimal performance or a potential problem for the future. A common place to log a warning is from handled exceptions.
 
 _examples_: invalid authentication, low disk space
 
-##### Error
+### Error
 
 An error should be logged when the current flow of execution is stopped due to a failure. These should indicate a failure in the current activity, not an application-wide failure. These will mainly be unhandled exceptions and recoverable failures.
 
 _example_: failure to execute or process a task
 
-##### Critical
+### Critical
 
 A critical log should describe an unrecoverable application or system crash, or a catastrophic failure that requires immediate attention.
 
